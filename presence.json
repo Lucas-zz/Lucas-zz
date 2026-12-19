@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": 1797707392332,
+  "provider": "lanyard",
+  "status": "offline",
+  "activities": {
+    "playing": {
+      "value": null,
+      "lastSeenAt": 1797650905300
+    },
+    "coding": {
+      "value": null,
+      "lastSeenAt": 1797374899183
+    },
+    "spotify": {
+      "value": null,
+      "lastSeenAt": 1797387297813
+    }
+  }
+}
